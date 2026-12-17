@@ -4,8 +4,8 @@
 
 ## Páginas
 
-- [Início](https://korerh.vercel.app/): apresentação da Kore RH Estratégico e acesso à página para empresas.
-- [Consultoria de RH para empresas](https://korerh.vercel.app/empresas/): quem é o Eduardo Guarachi, serviços, perguntas frequentes e contato.
+- [Início](https://korerh-eight.vercel.app/): apresentação da Kore RH Estratégico e acesso à página para empresas.
+- [Consultoria de RH para empresas](https://korerh-eight.vercel.app/empresas/): quem é o Eduardo Guarachi, serviços, perguntas frequentes e contato.
 
 ## Serviços
 
